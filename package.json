@@ -1,0 +1,31 @@
+{
+  "name": "linkguard-x402",
+  "version": "1.0.0",
+  "description": "Live SSRF-hardened affiliate redirect tracer, silent ?ref=/utm_* parameter stripping detector & FTC rel=sponsored compliance firewall via x402 ($0.01 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "linkguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "affiliate-link-auditor",
+    "redirect-chain-tracer",
+    "utm-stripping",
+    "ftc-disclosure",
+    "rel-sponsored",
+    "broken-link-checker",
+    "pseo-monetization",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

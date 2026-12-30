@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/linkguard-x402",
+  "description": "Live multi-hop affiliate redirect tracer, silent ?ref=/utm_* parameter-stripping detector & FTC rel=sponsored compliance auditor via MCP & x402.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/linkguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://linkguard.psyverse.fun/mcp"
+    }
+  ]
+}
