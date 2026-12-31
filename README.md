@@ -1,5 +1,7 @@
 # LinkGuard x402 · Live Affiliate Redirect & Attribution Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-linkguard-x402-c5708c04/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-linkguard-x402-c5708c04)
+
 Live SSRF-hardened multi-hop HTTP redirect tracer, silent `?ref=`/`?utm_*` parameter-stripping detector, HTML `rel="sponsored"` & FTC disclosure auditor, Cloudflare/Nginx query-preserving rule generator, and revenue-leakage TCO calculator.
 
 ## Endpoints & Channels
