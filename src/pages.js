@@ -156,7 +156,7 @@ export function renderHomePage() {
       <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;">
         <a class="btn" href="#probe-tool">Run Live Redirect Trace</a>
         <a class="btn btn-ghost" href="#kit-checkout">Get $19 MIT Affiliate Kit</a>
-        <a class="btn btn-ghost" href="${HUB_URL}/?tier=starter#bundle-checkout">All-119-Kit ($59) / $9 Starter</a>
+        <a class="btn btn-ghost" href="${HUB_URL}/?tier=starter#bundle-checkout">All-121-Kit ($59) / $9 Starter</a>
         <a class="btn btn-ghost" href="https://psyverse.fun/pay?sku=sovereign-ai#arsenal">Digital Vending</a>
       </div>
     </section>
