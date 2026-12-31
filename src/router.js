@@ -282,7 +282,7 @@ export async function routeRequest(req, res, deps = {}) {
     return;
   }
 
-  if (pathname === "/api/link/audit-html" && req.method === "POST") {
+  if (pathname === "/api/link/audit-html" && (req.method === "POST" || req.method === "GET")) {
     const resourceUrl = `${CANONICAL_URL}/api/link/audit-html`;
     const description = "Audit HTML outbound affiliate rel=sponsored & FTC disclosures ($0.005 Base USDC)";
     const payHeader = extractPaymentHeader(req);
@@ -300,11 +300,13 @@ export async function routeRequest(req, res, deps = {}) {
       return;
     }
     let body = {};
-    try {
-      body = await readJsonBody(req);
-    } catch (err) {
-      sendJson(req, res, 400, { ok: false, error: err.message });
-      return;
+    if (req.method === "POST") {
+      try {
+        body = await readJsonBody(req);
+      } catch (err) {
+        sendJson(req, res, 400, { ok: false, error: err.message });
+        return;
+      }
     }
     const settle = await verifyAndSettleX402({
       req,
@@ -325,7 +327,7 @@ export async function routeRequest(req, res, deps = {}) {
     return;
   }
 
-  if (pathname === "/api/link/harden" && req.method === "POST") {
+  if (pathname === "/api/link/harden" && (req.method === "POST" || req.method === "GET")) {
     const resourceUrl = `${CANONICAL_URL}/api/link/harden`;
     const description = "Generate query-preserving Cloudflare Worker, Nginx & FTC disclosure artifacts ($0.005 Base USDC)";
     const payHeader = extractPaymentHeader(req);
@@ -343,11 +345,13 @@ export async function routeRequest(req, res, deps = {}) {
       return;
     }
     let body = {};
-    try {
-      body = await readJsonBody(req);
-    } catch (err) {
-      sendJson(req, res, 400, { ok: false, error: err.message });
-      return;
+    if (req.method === "POST") {
+      try {
+        body = await readJsonBody(req);
+      } catch (err) {
+        sendJson(req, res, 400, { ok: false, error: err.message });
+        return;
+      }
     }
     const settle = await verifyAndSettleX402({
       req,
@@ -367,7 +371,7 @@ export async function routeRequest(req, res, deps = {}) {
     return;
   }
 
-  if (pathname === "/api/link/tco" && req.method === "POST") {
+  if (pathname === "/api/link/tco" && (req.method === "POST" || req.method === "GET")) {
     const resourceUrl = `${CANONICAL_URL}/api/link/tco`;
     const description = "Calculate monthly affiliate revenue leakage & SaaS savings ($0.002 Base USDC)";
     const payHeader = extractPaymentHeader(req);
@@ -385,11 +389,13 @@ export async function routeRequest(req, res, deps = {}) {
       return;
     }
     let body = {};
-    try {
-      body = await readJsonBody(req);
-    } catch (err) {
-      sendJson(req, res, 400, { ok: false, error: err.message });
-      return;
+    if (req.method === "POST") {
+      try {
+        body = await readJsonBody(req);
+      } catch (err) {
+        sendJson(req, res, 400, { ok: false, error: err.message });
+        return;
+      }
     }
     const settle = await verifyAndSettleX402({
       req,
