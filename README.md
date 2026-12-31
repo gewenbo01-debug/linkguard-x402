@@ -17,4 +17,4 @@ Live SSRF-hardened multi-hop HTTP redirect tracer, silent `?ref=`/`?utm_*` param
 
 ## Part of Sovereign AI Hub
 
-Bundled in [Sovereign AI Hub](https://sovereign-ai.psyverse.fun) (`120` tools, `All-118-Kit` bundle).
+Bundled in [Sovereign AI Hub](https://sovereign-ai.psyverse.fun) (`120` tools, `All-119-Kit` bundle).
